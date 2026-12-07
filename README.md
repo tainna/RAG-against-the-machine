@@ -1,4 +1,4 @@
-# vLLM 0.10.1 RAG
+# VLLM 0.10.1 RAG
 
 A local retrieval-augmented generation pipeline for the Python and Markdown
 sources in the vLLM 0.10.1 repository. Indexing and retrieval use BM25; answer
