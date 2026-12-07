@@ -1,0 +1,30 @@
+[project]
+name = "vllm-rag"
+version = "0.1.0"
+description = "A BM25 retrieval-augmented generation pipeline for vLLM 0.10.1"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fire>=0.7.0",
+    "pydantic>=2.7.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+generation = [
+    "torch>=2.2.0",
+    "transformers>=4.51.0",
+]
+
+[dependency-groups]
+dev = [
+    "debugpy>=1.8.0",
+    "flake8>=7.0.0",
+    "mypy>=1.10.0",
+]
+
+[tool.mypy]
+python_version = "3.10"
+check_untyped_defs = true
+ignore_missing_imports = true
+no_implicit_optional = true
